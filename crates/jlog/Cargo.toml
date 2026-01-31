@@ -1,0 +1,15 @@
+[package]
+name = "jlog"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "jlog"
+path = "src/main.rs"
+
+[dependencies]
+jachin-serial-core = { path = "../jachin-serial-core" }
+clap = { version = "4", features = ["derive"] }
+colored = "3"
+crossbeam-channel = "0.5"
+ctrlc = "3.4"
